@@ -109,7 +109,7 @@ _Figura 3. Impact Mapping-Elaboración propia. Nota: BG4 ataca el problema ident
 ![Product Backlog](assets/img/ProductBacklog.png)
 _Figura 4. Product Backlog - Elaboración propia. Nota: Esta figura muestra la tabla lista realizada por el grupo para ordenar el product backlog del proyecto en Jira_
 
-**Link:** https://ivonneibanez.atlassian.net/?continue=https%3A%2F%2Fivonneibanez.atlassian.net%2Fwelcome%2Fsoftware%3FprojectId%3D10002&atlOrigin=eyJpIjoiM2Y3NTc4N2YxZDY1NDEzZGE3ZGVmYzNhZmYzZDk3NGIiLCJwIjoiamlyYS1zb2Z0d2FyZSJ9
+**Link:** <https://ivonneibanez.atlassian.net/welcome/software?projectId=10002>
 
 | # Orden | User Story ID | Título | Descripción | Story Points |
 | :---: | :---: | :--- | :--- | :---: |
