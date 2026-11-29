@@ -1697,9 +1697,9 @@ A continuación, se registran las entrevistas de validación realizadas con cada
 | **Inicio en el video** | 00:00 |
 | **Duración** | 16:31 |
 
-Video de la entrevista de validación: [URL del video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415412_upc_edu_pe/IQDPTOC20G0_RLh3RzwNurfiAeUgjeFlB2w5pFY4ObwXnS4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=kZHBAq)
-
 ![Entrevista 1](assets/img/Capitulo%205/validation-01.png)
+
+**Link de la entrevista:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415412_upc_edu_pe/IQDPTOC20G0_RLh3RzwNurfiAeUgjeFlB2w5pFY4ObwXnS4?e=kZHBAq>
 
 **Resumen:** El entrevistado valoró la landing como interesante y llamativa, con buena distribución y colores que combinan. Le gustó que ofrezca dos idiomas y que la app concentre el chat, las reservas, la disponibilidad, las reseñas, los favoritos, el perfil, la seguridad y el mapa, de modo que no haga falta usar WhatsApp o llamadas. Le sorprendió positivamente encontrar el selector de idioma en la propia página (lo habitual es hallarlo en ajustes), además de las secciones de transacciones y disponibilidad. Calificó la landing con 6 sobre 7 ("casi perfecta"). En la aplicación web creó la cuenta como arrendatario y consultó dudas sobre el campo de licencia de conducir, que el entrevistador le indicó rellenar tal cual. Encontró el único vehículo eléctrico disponible sin problemas. Necesitó indicaciones del entrevistador para fijar la fecha de la reserva, para marcar un vehículo como favorito (se equivocó de pantalla y tuvo que repetir el paso) y para ubicar el mensaje al propietario y el estado de la reserva ("en mis reservas no hay todavía"). Calificó la facilidad de la app con 6 sobre 7 ("el comienzo es un poquito nuevo, pero ya luego le agarras la maña") y no encontró nada confuso. Lo que más le gustó fue el filtro por tipo de vehículo (es aficionado a las camionetas) y los favoritos, que le ahorran tiempo de búsqueda. No mencionó nada que le gustara menos. Considera que no le falta ninguna función y que la solicitud de datos personales (DNI) transmite confianza. Recomendaría Veygo con un 10 sobre 10 y comentó que le gustaría seguir explorando la aplicación.
 
@@ -1731,7 +1731,7 @@ Video de la entrevista de validación: [URL del video en Microsoft Stream](https
 
 ![Entrevista 2](assets/img/EntrevistaJoce.png)
 
-**Link de la entrevista:**[Entrevista 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a995_upc_edu_pe/IQCu_5vqmxfyS5GFxEQ1WU8dAWj8qjELSr0KPJYBt4fxAQI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=XDyT0S)
+**Link de la entrevista:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a995_upc_edu_pe/IQCu_5vqmxfyS5GFxEQ1WU8dAWj8qjELSr0KPJYBt4fxAQI?e=XDyT0S>
 
 **Resumen:** La interfaz le parece bastante intuitava, muy bonita, le recuerda a las interfaces de reserva de vuelos, muy sencillas y prácticas. Jose comenta que estaría bien agregar como dato el kilometraje del auto.
 
@@ -1759,7 +1759,7 @@ Video de la entrevista de validación: [URL del video en Microsoft Stream](https
 
 ![Entrevista 2](assets/img/Capitulo%205/JoaquinEntrevista.png)
 
-**Link de la entrevista:** [Entrevista 3](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410869_upc_edu_pe/IQCnrLavN52TTqYOrqpQTXneATHKu9M5XFFSah8Qrk2O358?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=1cN3Ec)
+**Link de la entrevista:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410869_upc_edu_pe/IQCnrLavN52TTqYOrqpQTXneATHKu9M5XFFSah8Qrk2O358?e=1cN3Ec>
 
 **Resumen:** A Joaquín la interfaz le parece bastante intuitiva, muy bien estructurada y con imágenes de calidad que permiten ver con detalle los modelos de los autos y los precios. Comenta que las pestañas ayudan bastante a la navegación y destaca positivamente la opción del modo oscuro y la comunicación directa con el propietario mediante el chat. Como sugerencia, menciona que sería útil poder personalizar los días de reserva de forma salteada (no necesariamente en una sola tanda consecutiva) y considerar la visualización de antecedentes o mayor información de seguridad sobre los usuarios.
 
@@ -1788,9 +1788,9 @@ Video de la entrevista de validación: [URL del video en Microsoft Stream](https
 | **Inicio en el video** | 00:00 |
 | **Duración** | 29:31 |
 
-**Link de la entrevista:** [Entrevista 4 - Rosa Medrano](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410869_upc_edu_pe/IQAveFJs3V2MRLCCWtZe0XdaAVcrOP1EVT9z0NdgcMV9ZXY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=JouiC3)
-
 ![Entrevista 4](assets/img/sprint3/validation-04.png)
+
+**Link de la entrevista:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410869_upc_edu_pe/IQAveFJs3V2MRLCCWtZe0XdaAVcrOP1EVT9z0NdgcMV9ZXY?e=JouiC3>
 
 **Resumen:** Rosa Medrano, propietaria de vehículos particulares, considera que Veygo es una plataforma interesante que permitiría a personas dedicadas al alquiler de vehículos llegar a más clientes y agilizar sus negocios, ya que actualmente utiliza principalmente Facebook y WhatsApp para promocionarlos, durante la exploración de la Landing Page, comprendió la propuesta de valor y encontró fácilmente el selector de idioma y la opción de registro, aunque manifestó dudas sobre el significado de "vehículos verificados". En la aplicación web presentó dificultades durante el registro de un vehículo, especialmente por algunos términos técnicos que no comprendía y por los campos del formulario, calificando esta actividad con 4 sobre 7, también señaló que el formulario de registro de usuarios debería indicar claramente los requisitos de la contraseña, por otro lado, encontró fácilmente el calendario de disponibilidad y las secciones de ingresos y calificaciones, destacando positivamente la posibilidad de visualizar las ganancias mensuales. Considera que podría confiar en Veygo para alquilar sus vehículos, pero sugirió incluir información sobre la ocupación del arrendatario y el uso que dará al vehículo, pues las condiciones y precios pueden variar según su finalidad, recomendaría Veygo con una calificación de 8 sobre 10 y valoró positivamente el desarrollo de este tipo de emprendimientos tecnológicos.
 
@@ -1822,7 +1822,7 @@ Video de la entrevista de validación: [URL del video en Microsoft Stream](https
 
 ![Entrevista 5](assets/img/EntrevistaCarlos.png)
 
-**Link de la entrevista:**[ Entrevista 4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a995_upc_edu_pe/IQCFvz7iDaZ5QYr1JokA3P12AaxMrYxnKkr3n1KDXS-eIn4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=J6a0Lp)
+**Link de la entrevista:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a995_upc_edu_pe/IQCFvz7iDaZ5QYr1JokA3P12AaxMrYxnKkr3n1KDXS-eIn4?e=J6a0Lp>
 
 **Resumen:** Comenta que la interfaz y la idea en general le parece interesante, pero que se debería correjir el error de invalid License.
 
@@ -1974,7 +1974,7 @@ El Video About-the-Product está dirigido a los visitantes de la Landing Page qu
 
 Duración: 09:12
 
-Video en Microsoft Stream: https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a995_upc_edu_pe/IQAPxEupSb-oSIS8ICtZoB2mARXYWI41GDY_WHlp8onX_Rw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QEhzpL
+Video en Microsoft Stream: <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a995_upc_edu_pe/IQAPxEupSb-oSIS8ICtZoB2mARXYWI41GDY_WHlp8onX_Rw?e=QEhzpL>
 
 Video en YouTube (incrustado en la Landing Page): https://youtu.be/CN-ecimHaOM
 
