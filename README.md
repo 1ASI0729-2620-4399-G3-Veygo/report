@@ -4,22 +4,17 @@
   
   <h1>Universidad Peruana de Ciencias Aplicadas</h1>
   <h2>Carrera de Ingeniería de Software</h2>
-  <br>
   <h2>1ASI0730</h2>
   <h2>Aplicaciones Web</h2>
   <h3>NRC</h3>
   <h2>16712</h2>
-  <br>
   <h1>Informe del Trabajo Final</h1>
-  <br>
   <h3>Docente</h3>
   <h2>Sánchez Seña, Alberto Wilmer</h2>
-  <br>
   <h3>Equipo:</h3>
   <h2>Kings</h2>
   <h3>Proyecto:</h3>
   <h2>Veygo</h2>
-  <br>
   <h3>Integrantes</h3>
 
 | Código | Apellidos y Nombres |
@@ -30,14 +25,12 @@
 | U20241A995 | Ivonne Beatriz Ibañez Torres |
 | U20221A390 | Eddo Su Caletti |
 
-  <br>
   <h3>Periodo 202602</h3>
   <h3>Diciembre 2026</h3>
   
 </div>
 
 ---
-
 
 ## Registro de Versiones del Informe
 
