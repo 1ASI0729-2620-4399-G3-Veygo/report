@@ -162,7 +162,7 @@ Ocupación: Estudiante universitario (UPC)
 **Detalles de la entrevista:**
 
 ![Foto Entrevista](assets/img/Entrevista-Segmento2.jpeg) <br>
-[[URL de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415412_upc_edu_pe/IQDBlJ29Nj3AR54gD6yFv5gzARTewdrKbZkZqUEjxWcEImc?e=5ZZQcC)] — Duración de la entrevista: [7:37]
+**URL de la entrevista:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415412_upc_edu_pe/IQDBlJ29Nj3AR54gD6yFv5gzARTewdrKbZkZqUEjxWcEImc?e=5ZZQcC> — Duración de la entrevista: [7:37]
  
 **Transcripción resumen de entrevista:**
 Andre suele alquilar vehículos de transmisión manual, ya que prefiere evitar autos automáticos o eléctricos por considerar que tienden a malograrse con mayor frecuencia. Indica que las plataformas que usa habitualmente le exigen DNI, licencia de conducir vigente y datos personales, además de ser mayor de edad y cumplir con las condiciones que impone cada propietario.
@@ -192,7 +192,7 @@ Ocupación: Estudia y trabaja
 **Detalles de la entrevista:**
 
 ![Foto Entrevista](assets/img/Entrevista-Segmento1-2.png) <br>
-[[URL de la entrevista](https://www.youtube.com/watch?v=uFiH1nisYHM)] — Duración de la entrevista: [6:26]
+**URL de la entrevista:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410869_upc_edu_pe/IQASJ9vIYKGBQI71ibfebv47AYw5iydx4LYs3n6C8qxQy74?e=hUZOoN> — Duración de la entrevista: [6:26]
 
 **Transcripción resumen de entrevista:**
 
@@ -225,7 +225,7 @@ Ocupación: Trabaja en un negocio familiar
 **Detalles de la entrevista:**
 
 ![Foto Entrevista](assets/img/Entrevista-Segmento1-3.png) <br>
-[[URL de la entrevista](https://drive.google.com/file/d/1qEhT1fvgC09HdDXzRPTrgDkUVPTtdTVm/view?usp=drive_link)] — Duración de la entrevista: [9:25]
+**URL de la entrevista:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410869_upc_edu_pe/IQD_LT1y28UPTp9k_3Ki-GGuAfYjfXk68-r59s-ZIhqlR6k?e=YrBD7e> — Duración de la entrevista: [9:25]
 
 **Transcripción resumen de entrevista:**
 
@@ -263,7 +263,7 @@ Ocupación: Actividades relacionadas con alquileres y el sector inmobiliario.
 
 ![Foto Entrevista](assets/img/Entrevista-Segmento2-1.png) <br>
 
-[[URL de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410869_upc_edu_pe/IQByXe_ysjdPQruuIg4F-UKXAfD0nShJMIXHYG85AuLxnKA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=1hb2rM)] — Duración aproximada de la entrevista: [5:23]
+**URL de la entrevista:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410869_upc_edu_pe/IQByXe_ysjdPQruuIg4F-UKXAfD0nShJMIXHYG85AuLxnKA?e=1hb2rM> — Duración aproximada de la entrevista: [5:23]
 
 **Transcripción resumen de entrevista:**
 
@@ -299,7 +299,7 @@ Ocupación: Alquiler de vehículos.
 
 ![Foto Entrevista](assets/img/Entrevista-Segmento2-2.png) <br>
 
-[[URL de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410869_upc_edu_pe/IQCk-fg6Q9M-TZawKUwWtB-PAWRLBvko53FWBVqXzqBvL_0?e=x7ZITR&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)] — Duración aproximada de la entrevista: [8:53]
+**URL de la entrevista:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410869_upc_edu_pe/IQCk-fg6Q9M-TZawKUwWtB-PAWRLBvko53FWBVqXzqBvL_0?e=x7ZITR> — Duración aproximada de la entrevista: [8:53]
 
 **Transcripción resumen de entrevista:**
 
@@ -336,7 +336,7 @@ Distrito: Santiago de Surco
 **Detalles de la entrevista:**
 ![Foto Entrevista](assets/img/Entrevista-Segmento2-3.png) <br>
 
-[[URL de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415412_upc_edu_pe/IQAr1YYTJJndQo73cCGv46GLAcaD7-zOFbndKlW4ViV5pd0?e=WATK4x)] — Duración de la entrevista: [3:54]
+**URL de la entrevista:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415412_upc_edu_pe/IQAr1YYTJJndQo73cCGv46GLAcaD7-zOFbndKlW4ViV5pd0?e=WATK4x> — Duración de la entrevista: [3:54]
  
 **Transcripción resumen de entrevista:**
 
