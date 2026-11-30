@@ -1665,9 +1665,9 @@ _(Nota: L = Leader, C = Collaborator. La matriz es una asignación propuesta que
 
 El Sprint Backlog 4 comprende las actividades correspondientes al Product Backlog, así como las tareas de integración, pruebas y despliegue final. Las actividades se organizan por bounded context, siguiendo la metodología Scrum y el flujo de trabajo GitFlow utilizado durante los Sprints anteriores. La planificación contempla la implementación de funcionalidades y la consolidación de los mecanismos de autenticación y autorización de Veygo.
 
-<!-- EVIDENCIA NUEVA PARA SPRINT 4: 
+
 ![Tablero del Sprint 4 en Jira](assets/img/sprint4/jira-sprint4-board.png)
--->
+
 
 **Enlace del Jira:** https://josueflores9283.atlassian.net/jira/software/projects/SCRUM/boards/1
 
@@ -1753,9 +1753,9 @@ La autenticación del Frontend Web Application se integró con el endpoint `POST
 
 El Frontend Web Application incorporó mecanismos de protección para las rutas privadas mediante Vue Router. Asimismo, las peticiones a los endpoints protegidos incluyen el token JWT en el encabezado `Authorization`, permitiendo al backend identificar la sesión del usuario.
 
-<!-- CAPTURA NUEVA:
+
 ![Autorización mediante token JWT](assets/img/sprint4/exec-02-jwt-authorization.png)
--->
+
 
 <h4>Gestión de sesiones</h4>
 
@@ -1902,9 +1902,9 @@ Los endpoints principales del contexto IAM son:
 - `PATCH /api/v1/users/{id}`: actualización de datos.
 - `PUT /api/v1/users/{id}/password`: cambio de contraseña.
 
-<!-- CAPTURA NUEVA:
+
 ![Integración del bounded context IAM en el backend](assets/img/sprint4/deploy-03-backend-iam.png)
--->
+
 
 4. Los cambios de IAM se integraron utilizando GitFlow y Pull Requests. Se trabajó con ramas de funcionalidad y se incorporaron progresivamente los componentes del dominio, aplicación, infraestructura e interfaces.
 
@@ -1960,9 +1960,9 @@ https://github.com/1ASI0729-2620-4399-G3-Veygo/frontend/pull/16
 Enlace del Pull Request #17:
 https://github.com/1ASI0729-2620-4399-G3-Veygo/frontend/pull/17
 
-<!-- CAPTURA NUEVA:
+
 ![Integración de IAM y JWT en el frontend](assets/img/sprint4/deploy-07-frontend-iam.png)
--->
+
 
 8. La configuración del Frontend Web Application conserva la variable `VITE_VEYGO_API_URL` en `.env.production`, apuntando a los Web Services desplegados en Render:
 
@@ -2002,9 +2002,8 @@ El historial de GitHub registra estas integraciones el 29 de noviembre de 2026. 
 
 De esta manera, el trabajo de integración del Sprint 4 consolida la arquitectura del proyecto y completa la transición del mecanismo de autenticación desde la Fake API hacia los Web Services desarrollados con ASP.NET Core.
 
-<!-- CAPTURA NUEVA:
 ![Integración final de los productos de Veygo](assets/img/sprint4/deploy-10-release-integration.png)
--->
+
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint.
 
@@ -2038,31 +2037,31 @@ A continuación, se presentan las capturas de los analíticos de GitHub que evid
 
 <h4>Web Services</h4>
 
-<!-- CAPTURA NUEVA:
+
 ![Contributors backend](assets/img/sprint4/insights-backend-contributors.png)
--->
+
 
 Contribuciones por integrante en el repositorio `backend` durante el Sprint 4, destacando la implementación de los componentes del bounded context IAM y su integración con los Web Services.
 
-<!-- CAPTURA NUEVA:
+
 ![Network backend](assets/img/sprint4/insights-backend-network.png)
--->
+
 
 Gráfico de red con las ramas `feature/*` de IAM integradas a `develop` y posteriormente a `main`, mediante los Pull Requests correspondientes.
 
 <h4>Frontend Web Application</h4>
 
-<!-- CAPTURA NUEVA:
+
 ![Contributors frontend](assets/img/sprint4/insights-frontend-contributors.png)
--->
+
 
 Contribuciones en el repositorio `frontend` durante el Sprint 4, correspondientes a la integración de la autenticación mediante JWT, protección de rutas y actualización de la documentación del proyecto.
 
 <h4>Landing Page</h4>
 
-<!-- CAPTURA NUEVA:
+
 ![Contributors landing](assets/img/sprint4/insights-landing-contributors.png)
--->
+
 
 Historial de contribuciones del repositorio `landing-Page`, cuya versión desarrollada en el Sprint 3 se mantuvo como componente de presentación y acceso al Frontend Web Application durante el Sprint 4.
 
