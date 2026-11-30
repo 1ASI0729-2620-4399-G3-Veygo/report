@@ -1459,9 +1459,6 @@ Ejemplo de error de `POST /api/v1/bookings` con `Accept-Language: es-419`:
   "detail": "El vehículo no está disponible en las fechas seleccionadas."
 }
 ```
-
-#### 5.2.3.7. Software Deployment Evidence for Sprint Review.
-
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review.
 
 En este Sprint se desplegaron tres productos: la primera versión de los **Web Services** en Render, con su base de datos MySQL en Aiven; una nueva versión del **Frontend Web Application** en Firebase Hosting, conectada a los Web Services; y una nueva versión de la **Landing Page** en GitHub Pages. Con este despliegue, la aplicación web dejó de usar la Fake API para los datos del negocio (vehículos, disponibilidad, reservas, favoritos, calificaciones, mensajes y notificaciones). La Fake API se mantiene únicamente para la gestión de usuarios (registro e inicio de sesión) hasta que el bounded context IAM se incorpore a los Web Services en el siguiente Sprint.
@@ -1608,6 +1605,475 @@ Contribuciones por integrante en el repositorio `frontend` durante el Sprint 3.
 ![Contributors landing](assets/img/sprint3/insights-landing-contributors.png)
 
 Contribuciones por integrante en el repositorio `landing-Page`.
+
+### 5.2.4. Sprint 4
+
+Para el cuarto Sprint, el equipo se enfocó en completar las funcionalidades restantes de **Veygo** y preparar la versión final de los productos digitales para el Release Review. El alcance de este Sprint contempla la verificación de identidad, recuperación de contraseña, gestión de pagos y reembolsos, entrega y devolución de vehículos, bloqueo manual de fechas y los Web Services complementarios de la Landing Page. Además, se prioriza la integración de estas funcionalidades con el Frontend Web Application, la corrección de incidencias y la validación de los principales flujos de negocio, incluyendo la autenticación mediante JWT, la protección de los endpoints y la gestión segura de las sesiones de usuario. Finalmente, se contempla la publicación de las versiones finales de la Landing Page, los RESTful Web Services y el Frontend Web Application.
+
+A continuación, se presentan las historias de usuario y technical stories propuestas para este Sprint, seleccionadas entre los elementos del Product Backlog que no fueron incluidos en las tablas de planificación de los Sprints anteriores:
+
+| ID | User Story / Technical Story | Epic | Priority | SP |
+| :-- | :-- | :-- | :-- | :-- |
+| US50 | Contacto y Redes Sociales | EP-01 | Low | 2 |
+| TS34 | Endpoint de Contenido Optimizado para Landing Page | EP-01 | Medium | 3 |
+| TS35 | Endpoint de Recursos de Internacionalización (i18n) | EP-01 | Medium | 3 |
+| TS36 | Endpoint de Registro de Eventos de Conversión | EP-01 | Low | 2 |
+| US01 | Verificación de Identidad de Usuarios | EP-02 | High | 5 |
+| TS26 | Endpoint de Verificación de Identidad | EP-02 | High | 5 |
+| US47 | Bloqueo Manual de Fechas | EP-06 | Medium | 3 |
+| US13 | Recuperación de Contraseña | EP-02 | Medium | 2 |
+| US44 | Pago de la Reserva | EP-07 | High | 8 |
+| US45 | Reembolso por Cancelación | EP-07 | High | 5 |
+| TS55 | Endpoints de Pagos y Reembolsos | EP-07 | High | 8 |
+| US46 | Registro de Entrega y Devolución del Vehículo | EP-07 | High | 5 |
+| TS56 | Endpoints de Entrega y Devolución | EP-07 | High | 5 |
+| | | | **Total Story Points** | **56** |
+
+#### 5.2.4.1. Sprint Planning 4.
+
+El Sprint Planning 4 se desarrolló como la reunión de organización del último ciclo de trabajo. Su propósito fue revisar los resultados del Sprint 3, identificar pendientes funcionales y técnicos, seleccionar las actividades de mayor prioridad y distribuir las tareas necesarias para la entrega final.
+
+| Campo | Detalle |
+|---|---|
+| **Sprint #** | Sprint 4 |
+| **Fecha** | 29/11/2026 |
+| **Hora** | 6:00pm |
+| **Lugar** | Reunión virtual vía Google Meet |
+| **Preparado por** | Josue Antonio Flores Apaico |
+| **Asistentes** | Josue Antonio Flores Apaico, Fabrizio Hamet Cano Ortiz, Marlon Alessandro Flores Siguas, Ivonne Beatriz Ibañez Torres y Eddo Su Caletti |
+| **Resumen del Review del Sprint 3** | Según el registro del Sprint 3, el equipo presentó la primera versión de los Web Services con ASP.NET Core, Entity Framework Core y MySQL, así como la integración de la Web Application y una actualización de la Landing Page, para el Release Review corresponde verificar que las funcionalidades documentadas continúen disponibles y que los flujos completos operen correctamente en las versiones finales desplegadas. |
+| **Resumen de la Retrospectiva del Sprint 3** | El equipo valoró positivamente la organización del desarrollo por bounded contexts, la distribución de responsabilidades y el trabajo colaborativo mediante GitFlow y Pull Requests, que facilitaron la implementación de los Web Services y su integración con el Frontend Web Application, como oportunidades de mejora, se identificó la necesidad de fortalecer las pruebas de integración entre los distintos módulos, mejorar la coordinación durante los despliegues y mantener actualizadas las evidencias técnicas y la documentación del proyecto. Para el Sprint 4 se propuso priorizar la corrección de errores, verificar el funcionamiento de los principales flujos de negocio, consolidar las versiones finales de los productos digitales y completar las evidencias necesarias para la entrega final. |
+| **Objetivo del Sprint 4** | Nuestro enfoque está en completar las funcionalidades pendientes y consolidar la versión final de Veygo, verificando la integración de la Landing Page, el Frontend Web Application y los RESTful Web Services, creemos que esto permitirá ofrecer a arrendatarios y propietarios una plataforma segura, confiable y accesible, con procesos de alquiler integrados y datos persistentes. Esto se confirmará cuando los usuarios puedan registrarse e iniciar sesión de forma segura mediante JWT, acceder a los recursos protegidos según su rol, buscar vehículos, gestionar publicaciones, realizar reservas y utilizar las funcionalidades incorporadas en este Sprint, con resultados de validación documentados y los productos digitales desplegados. |
+| **Velocity del Sprint 4** | 66 |
+| **Suma de Story Points** | 56 |
+
+#### 5.2.4.2. Aspect Leaders and Collaborators.
+
+Los aspectos de este Sprint se organizan según las historias que restan del Product Backlog y los bounded contexts de Veygo. A diferencia del Sprint 3, dedicado a la primera versión de los Web Services, en este Sprint se propone completar los módulos pendientes y verificar la integración final de la solución. Se mantiene el criterio de asignar líderes por especialidad y colaboradores para revisar Pull Requests, pruebas y despliegues.
+
+| Team Member | GitHub Username | IAM, identidad y recuperación | Fleet y disponibilidad | Booking, pagos y entrega | Landing Page y servicios complementarios | QA, UX e i18n | Release, OpenAPI y documentación |
+|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
+| **Flores Apaico, Josué Antonio** | **JosueFloresAp** | **L** | C | C | C | C | **L** |
+| **Flores Siguas, Marlon Alessandro** | **MarlonFS965** | C | **L** | C | C | C | C |
+| **Su Caletti, Eddo** | **Asalreon520** | C | C | **L** | C | C | C |
+| **Cano Ortiz, Fabrizio Hamet** | **Fabrizioco01** | C | C | C | **L** | C | C |
+| **Ibañez Torres, Ivonne Beatriz** | **MarlonLasarte** | C | C | C | C | **L** | C |
+
+_(Nota: L = Leader, C = Collaborator. La matriz es una asignación propuesta que debe coincidir con los responsables registrados en Jira y los Pull Requests del Sprint 4.)_
+
+#### 5.2.4.3. Sprint Backlog 4.
+
+El Sprint Backlog 4 comprende las actividades correspondientes al Product Backlog, así como las tareas de integración, pruebas y despliegue final. Las actividades se organizan por bounded context, siguiendo la metodología Scrum y el flujo de trabajo GitFlow utilizado durante los Sprints anteriores. La planificación contempla la implementación de funcionalidades y la consolidación de los mecanismos de autenticación y autorización de Veygo.
+
+<!-- EVIDENCIA NUEVA PARA SPRINT 4: 
+![Tablero del Sprint 4 en Jira](assets/img/sprint4/jira-sprint4-board.png)
+-->
+
+**Enlace del Jira:** https://josueflores9283.atlassian.net/jira/software/projects/SCRUM/boards/1
+
+| Sprint # | Sprint 4 | | | | | | |
+|---|---|---|---|---|---|---|---|
+| **Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
+| US50 | Contacto y redes sociales | T01 | Revisión de enlaces y contacto | Verificar y completar los enlaces de contacto y redes sociales de la Landing Page, con apertura correcta y textos en ambos idiomas. | 4 | Fabrizio | To Do |
+| TS34 | Endpoint de contenido optimizado para Landing Page | T02 | API de contenido para Landing | Implementar o verificar la entrega de contenido mediante `GET /api/v1/landing/content`, considerando caché HTTP y respuestas `200` y `304`. | 6 | Fabrizio | To Do |
+| TS35 | Endpoint de recursos de internacionalización | T03 | Endpoint de traducciones | Implementar o verificar `GET /api/v1/i18n/{locale}` y el comportamiento ante un idioma no soportado. | 5 | Fabrizio | To Do |
+| TS36 | Endpoint de registro de eventos de conversión | T04 | Registro de eventos de conversión | Implementar o verificar el registro de interacciones de la Landing Page y las respuestas a eventos incompletos. | 6 | Fabrizio | To Do |
+| US01 | Verificación de identidad de usuarios | T05 | Formulario y flujo de identidad | Integrar el envío de DNI y brevete, las validaciones de archivos y el estado de verificación en la interfaz. | 8 | Josué | To Do |
+| TS26 | Endpoint de verificación de identidad | T06 | Servicio de verificación documental | Incorporar `POST /api/v1/users/{userId}/identity-verification`, validar tipo y tamaño de archivos y restringir su acceso. | 8 | Josué | To Do |
+| US13 | Recuperación de contraseña | T07 | Recuperación de acceso | Implementar la solicitud y restablecimiento de contraseña por correo, con control de expiración del enlace. | 8 | Josué | To Do |
+| US47 | Bloqueo manual de fechas | T08 | Control manual de disponibilidad | Integrar el bloqueo y desbloqueo de días libres, y comprobar que no se alteren reservas confirmadas. | 5 | Marlon | To Do |
+| US44 | Pago de la reserva | T09 | Flujo de pago de reservas | Implementar y comprobar el pago de una reserva confirmada, incluyendo respuestas de aprobación y rechazo. | 8 | Eddo | To Do |
+| US45 | Reembolso por cancelación | T10 | Flujo de reembolsos | Implementar la solicitud de reembolso para cancelaciones que cumplan las reglas de negocio. | 6 | Eddo | To Do |
+| TS55 | Endpoints de pagos y reembolsos | T11 | Integración de pagos en backend | Incorporar los endpoints de pagos y reembolsos previstos en el Capítulo III y verificar los estados y errores HTTP. | 8 | Eddo | To Do |
+| US46 | Registro de entrega y devolución del vehículo | T12 | Registro de entrega y devolución | Incorporar los datos del estado del vehículo en la entrega y devolución, con las transiciones de reserva correspondientes. | 6 | Eddo | To Do |
+| TS56 | Endpoints de entrega y devolución | T13 | API de entrega y devolución | Implementar el registro de entrega y devolución, con validación de estados y prevención de duplicados. | 8 | Eddo | To Do |
+| — | Integración transversal de IAM | T14 | JWT y autorización en el release | Comprobar el registro e inicio de sesión contra el backend, el envío del token Bearer, la protección de rutas y la respuesta ante sesiones vencidas. | 5 | Josué | Por verificar en release |
+| — | Pruebas transversales | T15 | Pruebas de aceptación y regresión | Ejecutar escenarios Gherkin de los flujos de arrendatario y propietario, documentar incidencias y comprobar correcciones. | 8 | Ivonne / equipo | To Do |
+| — | Documentación de servicios | T16 | Actualización de OpenAPI | Contrastar las rutas y respuestas de los endpoints publicados con la documentación de Scalar y las Technical Stories. | 5 | Josué | To Do |
+| — | Despliegue final | T17 | Publicación y verificación de productos | Revisar los despliegues de Render, Firebase Hosting y GitHub Pages y la conexión con MySQL. | 6 | Josué / equipo | To Do |
+| — | Documentación de cierre | T18 | Informe, videos y evidencias | Actualizar el informe, incorporar capturas y commits verificables, revisar los enlaces y publicar los videos finales. | 6 | Equipo | To Do |
+
+#### 5.2.4.4. Development Evidence for Sprint Review.
+
+En la preparación del release se registraron cambios de integración de IAM en los repositorios `backend` y `frontend`. El backend incorporó la configuración de autenticación y autorización mediante **JWT**, contraseñas cifradas con **BCrypt**, protección de endpoints y una migración para el modelo de IAM. Por su parte, el Frontend Web Application incorporó el registro, inicio de sesión y cambio de contraseña contra el backend; también agregó el token en el encabezado `Authorization: Bearer`, protegió rutas privadas y retiró la dependencia de la Fake API para autenticación. Estos cambios se encuentran respaldados por commits del **29/11/2026**.
+
+La arquitectura continúa organizada por bounded contexts. El backend utiliza las capas Domain, Application, Infrastructure e Interfaces, mientras que el frontend mantiene las capas de dominio, aplicación, infraestructura y presentación. El equipo conserva GitFlow y Conventional Commits para integrar los cambios.
+
+**Repositorios:**
+- Web Services: https://github.com/1ASI0729-2620-4399-G3-Veygo/backend
+- Frontend Web Application: https://github.com/1ASI0729-2620-4399-G3-Veygo/frontend
+- Landing Page: https://github.com/1ASI0729-2620-4399-G3-Veygo/landing-Page
+- Acceptance Tests: https://github.com/1ASI0729-2620-4399-G3-Veygo/Veygo-AcceptanceTests
+
+A continuación, se presentan commits **efectivamente existentes en GitHub** vinculados con la integración de IAM.
+
+| Repository | Branch / integración | Commit Id | Commit Message | Committed by | Committed on (Date) |
+|---|---|---|---|---|---|
+| backend | IAM / Pull Requests hacia `develop` | `912d183c770c48caed03fdbd494b77d0d447a1b0` | `feat(iam): register IAM, authorization middleware and Bearer scheme in OpenAPI` | JosueFloresAp | 29/11/2026 |
+| backend | IAM / Pull Requests hacia `develop` | `a1df01a63ec85493bceac0c1b127d33fbb5edf1b` | `feat(iam): protect business endpoints with [Authorize]` | JosueFloresAp | 29/11/2026 |
+| backend | IAM / Pull Requests hacia `develop` | `7366b31c1de06567bbd99613d1b23117181946bb` | `feat(iam): seed sample users with hashed passwords` | JosueFloresAp | 29/11/2026 |
+| backend | IAM / Pull Requests hacia `develop` | `c8d1e95c6aff2368cde7c1e98376a87602fcea40` | `feat(iam): add AddIam migration` | JosueFloresAp | 29/11/2026 |
+| backend | `develop` > `main` | `92f1e8cc76949eac85632a29e848868fa739e8e7` | `Merge pull request #13 from 1ASI0729-2620-4399-G3-Veygo/develop` | JosueFloresAp | 29/11/2026 |
+| frontend | `feature/iam-integration` / Pull Request #16 | `4be0c1da4aaada0b9201d6d66ae70681f22ccee0` | `feat(shared): send JWT as Bearer header and end the session on 401` | JosueFloresAp | 29/11/2026 |
+| frontend | `feature/iam-integration` / Pull Request #16 | `52886c22e85f0bbab0d2d7532400393d5368cd14` | `feat(iam): sign in, sign up and change password against the backend` | JosueFloresAp | 29/11/2026 |
+| frontend | `feature/iam-integration` / Pull Request #16 | `56f013b9d183cdbe2b7895e2dff7603bdfa98202` | `feat(iam): protect routes with the token and show session expired message` | JosueFloresAp | 29/11/2026 |
+| frontend | `feature/iam-integration` / Pull Request #16 | `af197f56583f9ee180be2477f68c3fc8e2154320` | `chore(iam): remove Fake API and VITE_IAM_API_URL` | JosueFloresAp | 29/11/2026 |
+
+**Historial de commits:**
+- https://github.com/1ASI0729-2620-4399-G3-Veygo/backend/commits/main
+- https://github.com/1ASI0729-2620-4399-G3-Veygo/frontend/commits/main
+- https://github.com/1ASI0729-2620-4399-G3-Veygo/landing-Page/commits/main
+
+#### 5.2.4.5. Execution Evidence for Sprint Review.
+
+
+#### 5.2.4.5. Execution Evidence for Sprint Review.
+
+Durante este Sprint se integró el sistema de autenticación y autorización del bounded context IAM con el Frontend Web Application de Veygo, esta integración permitió reemplazar los servicios de la Fake API utilizados anteriormente para el registro e inicio de sesión por los RESTful Web Services desarrollados con ASP.NET Core.
+
+El sistema incorpora autenticación mediante tokens JWT, cifrado de contraseñas con BCrypt, protección de rutas privadas y gestión de sesiones expiradas. Los usuarios pueden registrarse e iniciar sesión mediante los endpoints del backend, mientras que las peticiones autenticadas incorporan el token en el encabezado `Authorization: Bearer {token}`.
+
+Link de la Landing Page: https://1asi0729-2620-4399-g3-veygo.github.io/landing-Page/
+
+Link de la aplicación: https://veygo-web-app.web.app
+
+| User Story / Technical Story | Evidencia |
+|---|---|
+| Integración IAM | Registro e inicio de sesión mediante los Web Services |
+| Integración IAM con JWT | Autenticación mediante tokens JWT |
+| Autorización de usuarios | Protección de endpoints y rutas privadas |
+| Gestión de sesiones | Manejo de sesiones expiradas y respuestas `401 Unauthorized` |
+| Gestión de cuentas | Actualización de datos personales y cambio de contraseña |
+| Integración del Frontend | Eliminación de la dependencia de la Fake API para autenticación |
+
+<h4>Autenticación con los Web Services</h4>
+
+La autenticación del Frontend Web Application se integró con el endpoint `POST /api/v1/tokens` del backend. Este servicio recibe las credenciales del usuario y devuelve sus datos junto con un token JWT, utilizado para las siguientes peticiones autenticadas.
+
+<!-- CAPTURA NUEVA:
+![Inicio de sesión con los Web Services](assets/img/sprint4/exec-01-sign-in-jwt.png)
+-->
+
+<h4>Protección de rutas y autorización</h4>
+
+El Frontend Web Application incorporó mecanismos de protección para las rutas privadas mediante Vue Router. Asimismo, las peticiones a los endpoints protegidos incluyen el token JWT en el encabezado `Authorization`, permitiendo al backend identificar la sesión del usuario.
+
+<!-- CAPTURA NUEVA:
+![Autorización mediante token JWT](assets/img/sprint4/exec-02-jwt-authorization.png)
+-->
+
+<h4>Gestión de sesiones</h4>
+
+Se incorporó el manejo de respuestas `401 Unauthorized` para gestionar las sesiones que dejan de ser válidas. Cuando se presenta esta respuesta en una petición privada, el Frontend Web Application finaliza la sesión y redirige al usuario hacia la pantalla de inicio de sesión.
+
+<!-- CAPTURA NUEVA:
+![Manejo de sesión expirada](assets/img/sprint4/exec-03-session-expired.png)
+-->
+
+<h4>Gestión de cuentas de usuario</h4>
+
+El bounded context IAM incorporó los servicios de registro, consulta y actualización del perfil, así como el cambio de contraseña. Las contraseñas se almacenan utilizando BCrypt y la modificación de datos privados requiere autenticación y autorización.
+
+<!-- CAPTURA NUEVA:
+![Gestión de cuentas mediante IAM](assets/img/sprint4/exec-04-user-profile.png)
+-->
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review.
+
+Durante este Sprint se integró el bounded context IAM a los RESTful Web Services de Veygo, desarrollados con ASP.NET Core, Entity Framework Core y MySQL. La autenticación y autorización se implementaron mediante tokens JWT y contraseñas protegidas con BCrypt, permitiendo que el Frontend Web Application gestione el registro e inicio de sesión directamente con el backend, sin depender de la Fake API utilizada anteriormente.
+
+Los endpoints se organizan por bounded context y utilizan el prefijo `/api/v1`. Los recursos protegidos requieren un token JWT en el encabezado `Authorization: Bearer {token}`, mientras que el registro, inicio de sesión y determinadas consultas públicas permiten acceso sin autenticación. Los errores se presentan mediante el formato estándar `ProblemDetails`, con soporte de mensajes en inglés y español.
+
+La documentación de los servicios se encuentra disponible mediante OpenAPI y la interfaz interactiva Scalar, que permite consultar los métodos HTTP, parámetros, esquemas de solicitud y respuestas de cada endpoint.
+
+Documentación desplegada (Scalar): https://veygo-platform.onrender.com/scalar
+
+Repositorio de los Web Services: https://github.com/1ASI0729-2620-4399-G3-Veygo/backend
+
+| Bounded Context | Endpoint | Acción | Sintaxis de llamada | Parámetros | Descripción del response |
+|---|---|---|---|---|---|
+| IAM | `/api/v1/users` | POST | `POST /api/v1/users` | Body: datos del usuario, contraseña y rol (`renter` u `owner`) | `201 Created` con el usuario registrado. `409 Conflict` si el correo ya existe. |
+| IAM | `/api/v1/tokens` | POST | `POST /api/v1/tokens` | Body: `email`, `password` | `200 OK` con los datos del usuario y su token JWT. `401 Unauthorized` si las credenciales son incorrectas. |
+| IAM | `/api/v1/users/{id}` | GET, PATCH, DELETE | `GET /api/v1/users/{id}` / `PATCH /api/v1/users/{id}` / `DELETE /api/v1/users/{id}` | Path: `id`. Body (PATCH): datos personales y preferencias. | Consulta o actualización del perfil; `204 No Content` al eliminar la cuenta. |
+| IAM | `/api/v1/users/{id}/password` | PUT | `PUT /api/v1/users/{id}/password` | Path: `id`. Body: contraseña actual y nueva contraseña. | `200 OK` con los datos actualizados o un error de validación. |
+| Fleet | `/api/v1/vehicles` | GET, POST | `GET /api/v1/vehicles?ownerId={id}&published=true` / `POST /api/v1/vehicles` | Query: `ownerId`, `published`. Body: información del vehículo. | Lista de vehículos o vehículo registrado mediante `201 Created`. |
+| Fleet | `/api/v1/vehicles/{id}` | GET, PUT, PATCH, DELETE | `GET /api/v1/vehicles/{id}` / `PUT /api/v1/vehicles/{id}` / `PATCH /api/v1/vehicles/{id}` / `DELETE /api/v1/vehicles/{id}` | Path: `id`. Body: datos o estado de publicación. | Consulta, actualización, publicación, retiro o eliminación del vehículo. |
+| Fleet | `/api/v1/blocked-dates` | GET, POST | `GET /api/v1/blocked-dates?vehicleId={id}` / `POST /api/v1/blocked-dates` | Query: `vehicleId`. Body: vehículo y fecha bloqueada. | Consulta de fechas bloqueadas o registro de un nuevo bloqueo. |
+| Fleet | `/api/v1/blocked-dates/{id}` | DELETE | `DELETE /api/v1/blocked-dates/{id}` | Path: `id` | `204 No Content` cuando se elimina el bloqueo. |
+| Booking | `/api/v1/bookings` | GET, POST | `GET /api/v1/bookings?renterId={id}` / `GET /api/v1/bookings?ownerId={id}` / `POST /api/v1/bookings` | Query: `renterId`, `ownerId`, `vehicleId`. Body (POST): vehículo, arrendatario, fechas y método de pago. | Lista de reservas o reserva creada en estado `pending`. `409 Conflict` ante fechas no disponibles. |
+| Booking | `/api/v1/bookings/{id}` | GET, PATCH | `GET /api/v1/bookings/{id}` / `PATCH /api/v1/bookings/{id}` | Path: `id`. Body (PATCH): nuevo estado de la reserva. | Consulta o actualización de la reserva según las transiciones permitidas. |
+| Engagement | `/api/v1/favorites` | GET, POST | `GET /api/v1/favorites?renterId={id}` / `POST /api/v1/favorites` | Query: `renterId`. Body: identificadores de arrendatario y vehículo. | Lista de favoritos o favorito registrado. |
+| Engagement | `/api/v1/favorites/{id}` | DELETE | `DELETE /api/v1/favorites/{id}` | Path: `id` | `204 No Content` al eliminar un favorito. |
+| Communication | `/api/v1/conversations` | GET, POST | `GET /api/v1/conversations?renterId={id}` / `POST /api/v1/conversations` | Query: `renterId` u `ownerId`. Body: datos de conversación. | Lista de conversaciones o nueva conversación registrada. |
+| Communication | `/api/v1/messages` | GET, POST | `GET /api/v1/messages?conversationId={id}` / `POST /api/v1/messages` | Query: `conversationId`. Body: contenido y datos del mensaje. | Consulta de mensajes o registro de un nuevo mensaje. |
+| Notification | `/api/v1/notifications` | GET, POST | `GET /api/v1/notifications?userId={id}` / `POST /api/v1/notifications` | Query: `userId`. Body: información de notificación. | Lista de notificaciones o notificación registrada. |
+| Notification | `/api/v1/notifications/{id}` | PATCH | `PATCH /api/v1/notifications/{id}` | Path: `id`. Body: `read` | Actualización del estado de lectura de la notificación. |
+| Reputation | `/api/v1/reviews` | GET, POST | `GET /api/v1/reviews?ownerId={id}` / `POST /api/v1/reviews` | Query: propietario, arrendatario o vehículo. Body: datos de reseña. | Lista de calificaciones o registro de una reseña para un alquiler finalizado. |
+
+Ejemplo de petición de `POST /api/v1/tokens`:
+
+```json
+{
+  "email": "leo.ramos@veygo.pe",
+  "password": "<contraseña_de_prueba>"
+}
+```
+
+Ejemplo ilustrativo de la estructura de respuesta:
+
+```json
+{
+  "user": {
+    "id": 1,
+    "fullName": "Leo Ramos",
+    "email": "leo.ramos@veygo.pe",
+    "role": "renter"
+  },
+  "token": "<token_JWT>"
+}
+```
+
+La respuesta contiene el recurso del usuario autenticado y un token JWT. El Frontend Web Application utiliza este token para acceder a los endpoints protegidos. El sistema también administra la expiración de la sesión y las respuestas de autorización, redirigiendo al usuario al inicio de sesión cuando corresponde.
+
+Ejemplo de petición de `POST /api/v1/bookings`:
+
+```json
+{
+  "vehicleId": 1,
+  "renterId": 1,
+  "startDate": "2026-11-20",
+  "endDate": "2026-11-23",
+  "paymentMethod": "card"
+}
+```
+
+La petición requiere autenticación mediante JWT. Los Web Services consultan la información del vehículo, verifican la disponibilidad del periodo solicitado y calculan el importe de la reserva. Cuando la operación es válida, se registra una nueva reserva en estado `pending` y se devuelve la información correspondiente.
+
+Ejemplo de respuesta de error para una reserva con fechas no disponibles:
+
+```json
+{
+  "title": "Conflict",
+  "status": 409,
+  "detail": "El vehículo no está disponible en las fechas seleccionadas."
+}
+```
+
+Los errores se gestionan mediante `ProblemDetails`, lo que permite al Frontend Web Application interpretar las respuestas de la API y presentar mensajes adecuados al usuario.
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review.
+
+Durante este Sprint se realizó la integración final del bounded context IAM en los **RESTful Web Services** de Veygo, incorporando autenticación mediante JWT, protección de endpoints y gestión de usuarios con contraseñas cifradas mediante BCrypt, asimismo, se actualizó el **Frontend Web Application** para consumir directamente los servicios de autenticación del backend, eliminando la dependencia de la Fake API utilizada en los Sprints anteriores. La arquitectura de despliegue se mantiene sobre Render para los Web Services, Firebase Hosting para el Frontend Web Application, GitHub Pages para la Landing Page y Aiven for MySQL para la persistencia de datos.
+
+Los cambios de IAM se integraron en las ramas principales de los repositorios `backend` y `frontend`, y permitieron consolidar los mecanismos de autenticación y autorización del proyecto dentro de los Web Services de Veygo.
+
+| Producto | Plataforma | Versión / integración | URL |
+|---|---|---|---|
+| Landing Page | GitHub Pages | v1.1.0 | https://1asi0729-2620-4399-g3-veygo.github.io/landing-Page/ |
+| Frontend Web Application | Firebase Hosting | Integración IAM/JWT en `main` | https://veygo-web-app.web.app |
+| Web Services (RESTful API) | Render | Integración IAM/JWT en `main` | https://veygo-platform.onrender.com/api/v1 |
+| Documentación de los Web Services | Scalar (OpenAPI) | Documentación del backend con IAM | https://veygo-platform.onrender.com/scalar |
+| Base de datos MySQL | Aiven for MySQL | MySQL 8.4 | Acceso privado |
+
+**Despliegue de los Web Services.** El repositorio `backend` utiliza Render como plataforma de alojamiento, con el servicio configurado mediante Docker y conectado a la rama `main`, durante el Sprint 4 se integraron los componentes de IAM, incluyendo el modelo de usuarios, los servicios de autenticación, el middleware de autorización y la configuración de los tokens JWT. El proyecto continúa utilizando Entity Framework Core para la persistencia de datos en MySQL, con las migraciones ejecutadas durante el inicio de la aplicación.
+
+**Despliegue del Frontend Web Application.** Se integraron los cambios que permiten utilizar los endpoints de IAM del backend para el registro, inicio de sesión y cambio de contraseña. El Frontend Web Application almacena el token JWT, lo incorpora en el encabezado `Authorization: Bearer {token}` y gestiona las respuestas de acceso no autorizado. La configuración de producción utiliza `VITE_VEYGO_API_URL` para comunicarse con los servicios alojados en Render.
+
+<h4>Base de datos MySQL en Aiven</h4>
+
+1. Se mantuvo la infraestructura de base de datos implementada durante el Sprint 3 mediante el servicio `veygo-mysql` de Aiven for MySQL 8.4. Los Web Services utilizan una conexión cifrada mediante SSL para comunicarse con la base de datos.
+
+Durante el Sprint 4 se incorporó al repositorio `backend` la migración `AddIam`, destinada a integrar las estructuras de persistencia del bounded context IAM. Esta migración forma parte del mecanismo de actualización del esquema administrado por Entity Framework Core.
+
+<!-- CAPTURA NUEVA:
+![Servicio MySQL de Veygo en Aiven](assets/img/sprint4/deploy-01-aiven-mysql.png)
+-->
+
+2. La aplicación utiliza la variable de entorno `ConnectionStrings__DefaultConnection` para establecer la conexión con Aiven. La configuración permite almacenar usuarios, vehículos, reservas y otros datos de negocio en una misma base de datos persistente.
+
+Las migraciones se gestionan mediante `Database.MigrateAsync()`, lo que permite incorporar los cambios del modelo de datos sin recurrir a la eliminación y reconstrucción completa de la base.
+
+<!-- CAPTURA NUEVA:
+![Migraciones de Entity Framework Core e IAM](assets/img/sprint4/deploy-02-iam-migration.png)
+-->
+
+<h4>Nueva versión de los Web Services en Render</h4>
+
+3. Se incorporaron al proyecto ASP.NET Core los componentes del bounded context IAM, organizados mediante las capas Domain, Application, Infrastructure e Interfaces.
+
+La implementación incluye las entidades y servicios de usuarios, el cifrado de contraseñas mediante BCrypt, la generación y validación de tokens JWT y los controladores REST para el registro y el inicio de sesión.
+
+Los endpoints principales del contexto IAM son:
+
+- `POST /api/v1/users`: registro de usuarios.
+- `POST /api/v1/tokens`: inicio de sesión y generación del token JWT.
+- `GET /api/v1/users/{id}`: consulta de perfil.
+- `PATCH /api/v1/users/{id}`: actualización de datos.
+- `PUT /api/v1/users/{id}/password`: cambio de contraseña.
+
+<!-- CAPTURA NUEVA:
+![Integración del bounded context IAM en el backend](assets/img/sprint4/deploy-03-backend-iam.png)
+-->
+
+4. Los cambios de IAM se integraron utilizando GitFlow y Pull Requests. Se trabajó con ramas de funcionalidad y se incorporaron progresivamente los componentes del dominio, aplicación, infraestructura e interfaces.
+
+El Pull Request #12 integró `feature/iam-integration` y el Pull Request #13 incorporó los cambios de `develop` en la rama principal del repositorio `backend`.
+
+Enlace del Pull Request #12:
+https://github.com/1ASI0729-2620-4399-G3-Veygo/backend/pull/12
+
+Enlace del Pull Request #13:
+https://github.com/1ASI0729-2620-4399-G3-Veygo/backend/pull/13
+
+<!-- CAPTURA NUEVA:
+![Pull Requests de integración de IAM en el backend](assets/img/sprint4/deploy-04-backend-pr.png)
+-->
+
+5. El servicio de Render utiliza el archivo `veygo-platform/Dockerfile` para la construcción y ejecución de los Web Services.
+
+La configuración del entorno incluye la cadena de conexión a MySQL, la variable `TokenSettings__Secret` para la firma de los tokens JWT, el entorno de producción y los orígenes permitidos por CORS, entre ellos el dominio del Frontend Web Application publicado mediante Firebase Hosting.
+
+El middleware de autorización utiliza los atributos `[Authorize]` y `[AllowAnonymous]` para distinguir entre recursos protegidos y públicos. Los endpoints privados requieren un token válido y responden con `401 Unauthorized` cuando no existe una sesión autorizada.
+
+<!-- CAPTURA NUEVA:
+![Configuración del servicio backend en Render](assets/img/sprint4/deploy-05-render-config.png)
+-->
+
+6. La integración del backend quedó registrada en la rama `main` mediante el commit `92f1e8cc`, correspondiente al Pull Request #13.
+
+Render mantiene configurado el despliegue automático a partir de los cambios realizados en `main`. La aplicación ASP.NET Core utiliza el puerto 8080 y publica tanto los recursos REST como la documentación OpenAPI a través de Scalar.
+
+La documentación se encuentra configurada en la ruta `/scalar`, mientras que el documento OpenAPI está disponible en `/openapi/v1.json`.
+
+<!-- CAPTURA NUEVA:
+![Web Services de Veygo en Render](assets/img/sprint4/deploy-06-render-live.png)
+
+![Documentación IAM en Scalar](assets/img/sprint4/deploy-06-scalar-iam.png)
+-->
+
+<h4>Nueva versión del Frontend Web Application en Firebase Hosting</h4>
+
+7. Se actualizó el Frontend Web Application para integrar los servicios del bounded context IAM.
+
+Los cambios incluyen el consumo de los endpoints de registro e inicio de sesión del backend, la gestión del token JWT y el control de las rutas privadas mediante Vue Router.
+
+Además, se incorporó el encabezado `Authorization: Bearer {token}` a las peticiones autenticadas y se configuró el cierre de sesión cuando un endpoint privado devuelve `401 Unauthorized`.
+
+La integración también eliminó la dependencia de `VITE_IAM_API_URL` y el uso de la Fake API para la autenticación.
+
+Estos cambios se integraron mediante el Pull Request #16 y posteriormente se incorporaron a la rama `main` mediante el Pull Request #17.
+
+Enlace del Pull Request #16:
+https://github.com/1ASI0729-2620-4399-G3-Veygo/frontend/pull/16
+
+Enlace del Pull Request #17:
+https://github.com/1ASI0729-2620-4399-G3-Veygo/frontend/pull/17
+
+<!-- CAPTURA NUEVA:
+![Integración de IAM y JWT en el frontend](assets/img/sprint4/deploy-07-frontend-iam.png)
+-->
+
+8. La configuración del Frontend Web Application conserva la variable `VITE_VEYGO_API_URL` en `.env.production`, apuntando a los Web Services desplegados en Render:
+
+`https://veygo-platform.onrender.com/api/v1`
+
+El proyecto utiliza Vue 3 y Vite. La construcción de producción se realiza mediante el comando `npm run build`, que genera los archivos de distribución en la carpeta `dist`.
+
+La aplicación utiliza Firebase Hosting como plataforma de publicación, mediante el comando `firebase deploy --only hosting`.
+
+La integración IAM incorporada al código permite que las pantallas de registro, inicio de sesión y gestión de cuenta consuman los servicios del backend, en lugar de utilizar los recursos de usuarios de la Fake API.
+
+<!-- CAPTURAS NUEVAS:
+![Compilación del Frontend Web Application](assets/img/sprint4/deploy-08-frontend-build.png)
+
+![Publicación del frontend en Firebase](assets/img/sprint4/deploy-08-firebase-deploy.png)
+
+![Inicio de sesión integrado con JWT](assets/img/sprint4/deploy-08-frontend-jwt.png)
+-->
+
+<h4>Versión final de la Landing Page en GitHub Pages</h4>
+
+9. La Landing Page conserva su publicación mediante GitHub Pages desde la rama `main` del repositorio `landing-Page`.
+
+La versión desarrollada en los Sprints anteriores incluye las secciones de presentación de Veygo, búsqueda de vehículos, categorías, testimonios, preguntas frecuentes y suscripción a novedades. También incorpora internacionalización en inglés y español, atributos de accesibilidad y los videos About-the-Product y About-the-Team.
+
+La Landing Page mantiene sus redirecciones hacia el Frontend Web Application publicado en Firebase Hosting, desde donde los usuarios pueden acceder a las funcionalidades del sistema.
+
+<!-- CAPTURA NUEVA:
+![Landing Page de Veygo en su versión final](assets/img/sprint4/deploy-09-landing-final.png)
+-->
+
+<h4>Integración y cierre del release</h4>
+
+10. Durante el Sprint 4 se integraron los cambios del bounded context IAM y su conexión con el Frontend Web Application. El repositorio `backend` incorporó la autenticación mediante JWT y la protección de endpoints, mientras que el repositorio `frontend` incorporó la gestión de sesiones y las llamadas de autenticación contra los Web Services.
+
+El historial de GitHub registra estas integraciones el 29 de noviembre de 2026. La arquitectura final mantiene la separación entre la Landing Page, el Frontend Web Application, los RESTful Web Services y la base de datos MySQL.
+
+De esta manera, el trabajo de integración del Sprint 4 consolida la arquitectura del proyecto y completa la transición del mecanismo de autenticación desde la Fake API hacia los Web Services desarrollados con ASP.NET Core.
+
+<!-- CAPTURA NUEVA:
+![Integración final de los productos de Veygo](assets/img/sprint4/deploy-10-release-integration.png)
+-->
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint.
+
+Durante este Sprint el equipo continuó trabajando en los tres repositorios principales de la organización 1ASI0729-2620-4399-G3-Veygo: `backend` para los RESTful Web Services, `frontend` para el Frontend Web Application y `landing-Page` para la Landing Page.
+
+El esfuerzo principal se concentró en el repositorio `backend`, donde se implementó e integró el bounded context IAM, incorporando la gestión de usuarios, autenticación con JWT, cifrado de contraseñas mediante BCrypt y autorización de los endpoints. El desarrollo se distribuyó entre los integrantes mediante ramas `feature/*`, siguiendo GitFlow y la organización por capas Domain, Application, Infrastructure e Interfaces. Los cambios se integraron a `develop` mediante Pull Requests y posteriormente a `main` para su publicación en Render.
+
+En el repositorio `frontend` se realizaron los cambios necesarios para conectar el registro, inicio de sesión y gestión de cuentas directamente con los Web Services. Se incorporó el envío del token JWT mediante el encabezado `Authorization: Bearer {token}`, la protección de rutas privadas y el manejo de sesiones expiradas. Asimismo, se eliminó la dependencia de la Fake API utilizada anteriormente para la autenticación. Por su parte, el repositorio `landing-Page` mantuvo la versión desarrollada en el Sprint anterior, conservando su internacionalización, accesibilidad, videos y redirecciones hacia la Web Application.
+
+| Integrante | Web Services (`backend`) | Frontend Web Application (`frontend`) | Landing Page (`landing-Page`) | Total de commits |
+|---|---|---|---|---|
+| Flores Apaico, Josué Antonio | Configuración e integración de IAM, seguridad JWT, migraciones y merges — 22 commits | Integración de IAM/JWT, manejo de sesiones y documentación — 8 commits | — | 30 |
+| Flores Siguas, Marlon Alessandro | feature/iam-infrastructure — 8 commits | — | — | 8 |
+| Su Caletti, Eddo | feature/iam-domain — 15 commits | — | — | 15 |
+| Cano Ortiz, Fabrizio Hamet | feature/iam-interfaces — 6 commits | — | — | 6 |
+| Ibañez Torres, Ivonne Beatriz | feature/iam-application — 6 commits | — | — | 6 |
+| | | | **Total** | **65** |
+
+Las contribuciones corresponden a los commits registrados el 29 de noviembre de 2026 en los repositorios del proyecto, incluyendo los commits de desarrollo y de integración de ramas.
+
+| Repositorio | Pull Requests integrados | Commits de desarrollo | Commits de merge | Tag de versión |
+|---|---|---|---|---|
+| backend | 7 | 48 | 9 | — |
+| frontend | 3 | 5 | 3 | — |
+| landing-Page | 0 | 0 | 0 | — |
+| **Total** | **10** | **53** | **12** | — |
+
+Los Pull Requests del backend comprendieron la configuración inicial de IAM, las capas Domain, Application, Infrastructure e Interfaces, la integración del contexto y la incorporación de los cambios a `main`. En el frontend se integraron los cambios de autenticación, la rama `develop` y la actualización de la documentación técnica.
+
+A continuación, se presentan las capturas de los analíticos de GitHub que evidencian la participación de los miembros del equipo en cada repositorio durante este Sprint:
+
+<h4>Web Services</h4>
+
+<!-- CAPTURA NUEVA:
+![Contributors backend](assets/img/sprint4/insights-backend-contributors.png)
+-->
+
+Contribuciones por integrante en el repositorio `backend` durante el Sprint 4, destacando la implementación de los componentes del bounded context IAM y su integración con los Web Services.
+
+<!-- CAPTURA NUEVA:
+![Network backend](assets/img/sprint4/insights-backend-network.png)
+-->
+
+Gráfico de red con las ramas `feature/*` de IAM integradas a `develop` y posteriormente a `main`, mediante los Pull Requests correspondientes.
+
+<h4>Frontend Web Application</h4>
+
+<!-- CAPTURA NUEVA:
+![Contributors frontend](assets/img/sprint4/insights-frontend-contributors.png)
+-->
+
+Contribuciones en el repositorio `frontend` durante el Sprint 4, correspondientes a la integración de la autenticación mediante JWT, protección de rutas y actualización de la documentación del proyecto.
+
+<h4>Landing Page</h4>
+
+<!-- CAPTURA NUEVA:
+![Contributors landing](assets/img/sprint4/insights-landing-contributors.png)
+-->
+
+Historial de contribuciones del repositorio `landing-Page`, cuya versión desarrollada en el Sprint 3 se mantuvo como componente de presentación y acceso al Frontend Web Application durante el Sprint 4.
 
 ## 5.3. Validation Interviews.
 
