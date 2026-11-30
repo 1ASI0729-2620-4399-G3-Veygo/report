@@ -100,6 +100,31 @@ A continuación, se presentan las evidencias del trabajo y colaboración en el r
 
 ![network3](Zyntra/assets/img/sprint3/Network3.png)
 
+
+### TB2
+
+
+
+A continuación, se presentan las evidencias del trabajo y colaboración en el repositorio del informe, según los Insights de GitHub:
+
+
+Report 
+
+
+
+Front 
+
+![aditions4(1)](Zyntra/assets/img/sprint4/sprint4comi.png)
+
+![network4(1)](Zyntra/assets/img/sprint4/Graficodered%20front.png)
+
+Back
+
+![aditions4(2)](Zyntra/assets/img/sprint4/ColaboradoresBack.png)
+
+![network4(2)](Zyntra/assets/img/sprint4/Graficoderedback.png)
+
+
 # Indice
 
 - [Student Outcome](#student-outcome)
