@@ -1726,9 +1726,6 @@ A continuación, se presentan commits **efectivamente existentes en GitHub** vin
 
 #### 5.2.4.5. Execution Evidence for Sprint Review.
 
-
-#### 5.2.4.5. Execution Evidence for Sprint Review.
-
 Durante este Sprint se integró el sistema de autenticación y autorización del bounded context IAM con el Frontend Web Application de Veygo, esta integración permitió reemplazar los servicios de la Fake API utilizados anteriormente para el registro e inicio de sesión por los RESTful Web Services desarrollados con ASP.NET Core.
 
 El sistema incorpora autenticación mediante tokens JWT, cifrado de contraseñas con BCrypt, protección de rutas privadas y gestión de sesiones expiradas. Los usuarios pueden registrarse e iniciar sesión mediante los endpoints del backend, mientras que las peticiones autenticadas incorporan el token en el encabezado `Authorization: Bearer {token}`.
@@ -1750,9 +1747,7 @@ Link de la aplicación: https://veygo-web-app.web.app
 
 La autenticación del Frontend Web Application se integró con el endpoint `POST /api/v1/tokens` del backend. Este servicio recibe las credenciales del usuario y devuelve sus datos junto con un token JWT, utilizado para las siguientes peticiones autenticadas.
 
-<!-- CAPTURA NUEVA:
 ![Inicio de sesión con los Web Services](assets/img/sprint4/exec-01-sign-in-jwt.png)
--->
 
 <h4>Protección de rutas y autorización</h4>
 
@@ -1766,17 +1761,13 @@ El Frontend Web Application incorporó mecanismos de protección para las rutas 
 
 Se incorporó el manejo de respuestas `401 Unauthorized` para gestionar las sesiones que dejan de ser válidas. Cuando se presenta esta respuesta en una petición privada, el Frontend Web Application finaliza la sesión y redirige al usuario hacia la pantalla de inicio de sesión.
 
-<!-- CAPTURA NUEVA:
 ![Manejo de sesión expirada](assets/img/sprint4/exec-03-session-expired.png)
--->
 
 <h4>Gestión de cuentas de usuario</h4>
 
 El bounded context IAM incorporó los servicios de registro, consulta y actualización del perfil, así como el cambio de contraseña. Las contraseñas se almacenan utilizando BCrypt y la modificación de datos privados requiere autenticación y autorización.
 
-<!-- CAPTURA NUEVA:
 ![Gestión de cuentas mediante IAM](assets/img/sprint4/exec-04-user-profile.png)
--->
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review.
 
